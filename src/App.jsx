@@ -23,7 +23,7 @@ function App() {
     setGetImage(event.target.value);
   };
 
-  useEffect(()=> {
+  useEffect(()=> {2
     const requisitionApi = async ()=>{
       const responseApi = await publicApi.get(pokemonNumber);
       setPokemon(responseApi.data.name)
